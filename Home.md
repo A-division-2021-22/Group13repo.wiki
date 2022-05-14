@@ -1,0 +1,4 @@
+## **TEAM 13**
+|  **SI NO.** |  **NAME OF THE MEMBERS**  |  **ADDRESS**  |  **HOBBIES**  |  **DEPARTMENT**|  **PHOTO**  |
+|-------------|---------------------------|---------------|---------------|----------------|-------------|
+|1|Akash Nikade| Nikade Wada, Kurli, tq-Nipani, Dist-Belgaum|Watching movies|CS||
