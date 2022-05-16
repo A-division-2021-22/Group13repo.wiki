@@ -1,4 +1,4 @@
-## **TEAM 13**
+## **INTRODUCTION**
 |  **SI NO.** |  **NAME OF THE MEMBERS**  |  **ADDRESS**  |  **HOBBIES**  |  **DEPARTMENT**|  **PHOTO**  |
 |-------------|---------------------------|---------------|---------------|----------------|-------------|
 |1|Mr. Akash Nikade| Nikade Wada, Kurli, tq-Nipani, Dist-Belgaum|Watching movies|Computer Science|<img src="https://user-images.githubusercontent.com/105360375/168515000-432d0a02-71a5-4036-8ae5-ba2be3a42e60.jpeg" width=100>|
